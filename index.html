@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>FutureX Landing Page</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    background: linear-gradient(135deg,#0f172a,#1e293b);
+    color:white;
+    overflow-x:hidden;
+}
+
+/* NAVBAR */
+nav{
+    display:flex;
+    justify-content:space-between;
+    padding:20px 60px;
+    align-items:center;
+    position:sticky;
+    top:0;
+    background:rgba(0,0,0,0.3);
+    backdrop-filter: blur(10px);
+}
+
+nav h1{
+    color:#38bdf8;
+}
+
+nav ul{
+    display:flex;
+    gap:25px;
+    list-style:none;
+}
+
+nav ul li{
+    cursor:pointer;
+    transition:0.3s;
+}
+
+nav ul li:hover{
+    color:#38bdf8;
+}
+
+/* HERO */
+.hero{
+    text-align:center;
+    padding:120px 20px;
+}
+
+.hero h2{
+    font-size:50px;
+    background:linear-gradient(90deg,#38bdf8,#a78bfa);
+    -webkit-background-clip:text;
+    -webkit-text-fill-color:transparent;
+    animation:fade 2s ease-in-out;
+}
+
+.hero p{
+    margin-top:20px;
+    font-size:18px;
+    opacity:0.8;
+}
+
+.btn{
+    margin-top:30px;
+    padding:12px 25px;
+    border:none;
+    background:#38bdf8;
+    color:black;
+    font-weight:bold;
+    border-radius:30px;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+.btn:hover{
+    transform:scale(1.1);
+    background:#a78bfa;
+}
+
+/* FEATURES */
+.section{
+    padding:80px 60px;
+    text-align:center;
+}
+
+.section h3{
+    font-size:30px;
+    margin-bottom:40px;
+}
+
+.cards{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:20px;
+}
+
+.card{
+    background:rgba(255,255,255,0.05);
+    padding:30px;
+    border-radius:20px;
+    backdrop-filter: blur(10px);
+    transition:0.3s;
+}
+
+.card:hover{
+    transform:translateY(-10px);
+    background:rgba(255,255,255,0.1);
+}
+
+/* FOOTER */
+footer{
+    text-align:center;
+    padding:30px;
+    background:rgba(0,0,0,0.4);
+    margin-top:50px;
+}
+
+/* ANIMATION */
+@keyframes fade{
+    from{opacity:0; transform:translateY(20px);}
+    to{opacity:1; transform:translateY(0);}
+}
+
+/* RESPONSIVE */
+@media(max-width:768px){
+    nav{
+        flex-direction:column;
+        gap:10px;
+    }
+
+    .hero h2{
+        font-size:35px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+    <h1>FutureX</h1>
+    <ul>
+        <li>Home</li>
+        <li>Features</li>
+        <li>Services</li>
+        <li>Contact</li>
+    </ul>
+</nav>
+
+<section class="hero">
+    <h2>Build The Future With CSS</h2>
+    <p>A modern responsive website made using pure HTML & CSS</p>
+    <button class="btn">Get Started</button>
+</section>
+
+<section class="section">
+    <h3>🔥 Features</h3>
+    <div class="cards">
+        <div class="card">⚡ Fast Performance</div>
+        <div class="card">🎨 Modern UI Design</div>
+        <div class="card">📱 Fully Responsive</div>
+        <div class="card">🚀 Smooth Animations</div>
+    </div>
+</section>
+
+<section class="section">
+    <h3>💼 Our Services</h3>
+    <div class="cards">
+        <div class="card">Web Design</div>
+        <div class="card">UI/UX Design</div>
+        <div class="card">Frontend Development</div>
+        <div class="card">Landing Pages</div>
+    </div>
+</section>
+
+<footer>
+    © 2026 FutureX | Built with HTML & CSS 💙
+</footer>
+
+</body>
+</html>
